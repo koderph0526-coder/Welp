@@ -1,0 +1,1387 @@
+{
+  "cards": [
+    {
+      "id": "aC1",
+      "name": "Clank",
+
+      "role": "Ancestry",
+      "description": "<i>Clanks are sentient mechanical beings built from a variety of materials, including metal, wood, and stone.</i><br><strong><i>Purposeful Design:</i></strong> Decide who made you and for what purpose. At character creation, choose one of your Experiences that best aligns with this purpose and gain a permanent +1 bonus to it.<br><strong><i>Efficient:</i></strong> When you take a short rest, you can choose a long rest move instead of a short rest move."
+    },
+    {
+      "id": "aC2",
+      "name": "Drakona",
+      "img": "",
+      "role": "Ancestry",
+      "description": "<i>Drakona resemble wingless dragons in humanoid form and possess a powerful elemental breath.</i>"
+    },
+    { "id": "aC3", "name": "Dwarf", "role": "Ancestry" },
+    { "id": "aC4", "name": "Elf", "role": "Ancestry" },
+    { "id": "aC5", "name": "Faerie", "role": "Ancestry" },
+    { "id": "aC6", "name": "Fawn", "role": "Ancestry" },
+    { "id": "aC7", "name": "Firbolg", "role": "Ancestry" },
+    { "id": "aC8", "name": "Fungril", "role": "Ancestry" },
+    { "id": "aC9", "name": "Galapa", "role": "Ancestry" },
+    { "id": "aC10", "name": "Giant", "role": "Ancestry" },
+    { "id": "aC11", "name": "Goblin", "role": "Ancestry" },
+    { "id": "aC12", "name": "Halfling", "role": "Ancestry" },
+    { "id": "aC13", "name": "Human", "role": "Ancestry" },
+    { "id": "aC14", "name": "Infernis", "role": "Ancestry" },
+    { "id": "aC15", "name": "Katari", "role": "Ancestry" },
+    { "id": "aC16", "name": "Orc", "role": "Ancestry" },
+    { "id": "aC17", "name": "Ribbit", "role": "Ancestry" },
+    { "id": "aC18", "name": "Simiah", "role": "Ancestry" },
+
+    { "id": "cC1", "name": "Highborne", "role": "Community" },
+    { "id": "cC2", "name": "Loreborne", "role": "Community" },
+    { "id": "cC3", "name": "Orderborne", "role": "Community" },
+    { "id": "cC4", "name": "Ridgeborne", "role": "Community" },
+    { "id": "cC5", "name": "Seaborne", "role": "Community" },
+    { "id": "cC6", "name": "Slyborne", "role": "Community" },
+    { "id": "cC7", "name": "Underborne", "role": "Community" },
+    { "id": "cC8", "name": "", "role": "Community" },
+    { "id": "cC9", "name": "", "role": "Community" },
+
+    { "id": "sC", "name": "", "role": "Subclass" },
+    { "id": "sC", "name": "", "role": "Subclass" },
+    { "id": "sC", "name": "", "role": "Subclass" },
+    { "id": "sC", "name": "", "role": "Subclass" },
+    { "id": "sC", "name": "", "role": "Subclass" },
+    { "id": "sC", "name": "", "role": "Subclass" },
+    { "id": "sC", "name": "", "role": "Subclass" },
+    { "id": "sC", "name": "", "role": "Subclass" },
+    { "id": "sC", "name": "", "role": "Subclass" },
+    { "id": "sC", "name": "", "role": "Subclass" },
+    { "id": "sC", "name": "", "role": "Subclass" },
+    { "id": "sC", "name": "", "role": "Subclass" },
+    { "id": "sC", "name": "", "role": "Subclass" },
+    { "id": "sC", "name": "", "role": "Subclass" },
+    { "id": "sC", "name": "", "role": "Subclass" },
+    { "id": "sC", "name": "", "role": "Subclass" },
+    { "id": "sC", "name": "", "role": "Subclass" },
+    { "id": "sC", "name": "", "role": "Subclass" },
+
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Arcana",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Arcana",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Arcana",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Arcana",
+      "category": "lvl2"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Arcana",
+      "category": "lvl2"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Arcana",
+      "category": "lvl3"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Arcana",
+      "category": "lvl3"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Arcana",
+      "category": "lvl4"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Arcana",
+      "category": "lvl4"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Arcana",
+      "category": "lvl5"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Arcana",
+      "category": "lvl5"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Arcana",
+      "category": "lvl6"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Arcana",
+      "category": "lvl6"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Arcana",
+      "category": "lvl7"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Arcana",
+      "category": "lvl7"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Arcana",
+      "category": "lvl8"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Arcana",
+      "category": "lvl8"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Arcana",
+      "category": "lvl9"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Arcana",
+      "category": "lvl9"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Arcana",
+      "category": "lvl10"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Arcana",
+      "category": "lvl10"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Blade",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Blade",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Blade",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Blade",
+      "category": "lvl2"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Blade",
+      "category": "lvl2"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Blade",
+      "category": "lvl3"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Blade",
+      "category": "lvl3"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Blade",
+      "category": "lvl4"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Blade",
+      "category": "lvl4"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Blade",
+      "category": "lvl5"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Blade",
+      "category": "lvl5"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Blade",
+      "category": "lvl6"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Blade",
+      "category": "lvl6"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Blade",
+      "category": "lvl7"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Blade",
+      "category": "lvl7"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Blade",
+      "category": "lvl8"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Blade",
+      "category": "lvl8"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Blade",
+      "category": "lvl9"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Blade",
+      "category": "lvl9"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Blade",
+      "category": "lvl10"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Blade",
+      "category": "lvl10"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Bone",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Bone",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Bone",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Bone",
+      "category": "lvl2"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Bone",
+      "category": "lvl2"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Bone",
+      "category": "lvl3"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Bone",
+      "category": "lvl3"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Bone",
+      "category": "lvl4"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Bone",
+      "category": "lvl4"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Bone",
+      "category": "lvl5"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Bone",
+      "category": "lvl5"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Bone",
+      "category": "lvl6"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Bone",
+      "category": "lvl6"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Bone",
+      "category": "lvl7"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Bone",
+      "category": "lvl7"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Bone",
+      "category": "lvl8"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Bone",
+      "category": "lvl8"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Bone",
+      "category": "lvl9"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Bone",
+      "category": "lvl9"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Bone",
+      "category": "lvl10"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Bone",
+      "category": "lvl10"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Codex",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Codex",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Codex",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Codex",
+      "category": "lvl2"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Codex",
+      "category": "lvl2"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Codex",
+      "category": "lvl3"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Codex",
+      "category": "lvl3"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Codex",
+      "category": "lvl4"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Codex",
+      "category": "lvl4"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Codex",
+      "category": "lvl5"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Codex",
+      "category": "lvl5"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Codex",
+      "category": "lvl6"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Codex",
+      "category": "lvl6"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Codex",
+      "category": "lvl7"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Codex",
+      "category": "lvl7"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Codex",
+      "category": "lvl8"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Codex",
+      "category": "lvl8"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Codex",
+      "category": "lvl9"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Codex",
+      "category": "lvl9"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Codex",
+      "category": "lvl10"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Codex",
+      "category": "lvl10"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Grace",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Grace",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Grace",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Grace",
+      "category": "lvl2"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Grace",
+      "category": "lvl2"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Grace",
+      "category": "lvl3"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Grace",
+      "category": "lvl3"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Grace",
+      "category": "lvl4"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Grace",
+      "category": "lvl4"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Grace",
+      "category": "lvl5"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Grace",
+      "category": "lvl5"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Grace",
+      "category": "lvl6"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Grace",
+      "category": "lvl6"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Grace",
+      "category": "lvl7"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Grace",
+      "category": "lvl7"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Grace",
+      "category": "lvl8"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Grace",
+      "category": "lvl8"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Grace",
+      "category": "lvl9"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Grace",
+      "category": "lvl9"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Grace",
+      "category": "lvl10"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Grace",
+      "category": "lvl10"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Midnight",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Midnight",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Midnight",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Midnight",
+      "category": "lvl2"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Midnight",
+      "category": "lvl2"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Midnight",
+      "category": "lvl3"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Midnight",
+      "category": "lvl3"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Midnight",
+      "category": "lvl4"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Midnight",
+      "category": "lvl4"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Midnight",
+      "category": "lvl5"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Midnight",
+      "category": "lvl5"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Midnight",
+      "category": "lvl6"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Midnight",
+      "category": "lvl6"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Midnight",
+      "category": "lvl7"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Midnight",
+      "category": "lvl7"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Midnight",
+      "category": "lvl8"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Midnight",
+      "category": "lvl8"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Midnight",
+      "category": "lvl9"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Midnight",
+      "category": "lvl9"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Midnight",
+      "category": "lvl10"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Midnight",
+      "category": "lvl10"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Sage",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Sage",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Sage",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Sage",
+      "category": "lvl2"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Sage",
+      "category": "lvl2"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Sage",
+      "category": "lvl3"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Sage",
+      "category": "lvl3"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Sage",
+      "category": "lvl4"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Sage",
+      "category": "lvl4"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Sage",
+      "category": "lvl5"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Sage",
+      "category": "lvl5"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Sage",
+      "category": "lvl6"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Sage",
+      "category": "lvl6"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Sage",
+      "category": "lvl7"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Sage",
+      "category": "lvl7"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Sage",
+      "category": "lvl8"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Sage",
+      "category": "lvl8"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Sage",
+      "category": "lvl9"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Sage",
+      "category": "lvl9"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Sage",
+      "category": "lvl10"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Sage",
+      "category": "lvl10"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Splendor",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Splendor",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Splendor",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Splendor",
+      "category": "lvl2"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Splendor",
+      "category": "lvl2"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Splendor",
+      "category": "lvl3"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Splendor",
+      "category": "lvl3"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Splendor",
+      "category": "lvl4"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Splendor",
+      "category": "lvl4"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Splendor",
+      "category": "lvl5"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Splendor",
+      "category": "lvl5"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Splendor",
+      "category": "lvl6"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Splendor",
+      "category": "lvl6"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Splendor",
+      "category": "lvl7"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Splendor",
+      "category": "lvl7"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Splendor",
+      "category": "lvl8"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Splendor",
+      "category": "lvl8"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Splendor",
+      "category": "lvl9"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Splendor",
+      "category": "lvl9"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Splendor",
+      "category": "lvl10"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Splendor",
+      "category": "lvl10"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Valor",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Valor",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Valor",
+      "category": "lvl1"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Valor",
+      "category": "lvl2"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Valor",
+      "category": "lvl2"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Valor",
+      "category": "lvl3"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Valor",
+      "category": "lvl3"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Valor",
+      "category": "lvl4"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Valor",
+      "category": "lvl4"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Valor",
+      "category": "lvl5"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Valor",
+      "category": "lvl5"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Valor",
+      "category": "lvl6"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Valor",
+      "category": "lvl6"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Valor",
+      "category": "lvl7"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Valor",
+      "category": "lvl7"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Valor",
+      "category": "lvl8"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Valor",
+      "category": "lvl8"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Valor",
+      "category": "lvl9"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Valor",
+      "category": "lvl9"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Valor",
+      "category": "lvl10"
+    },
+    {
+      "id": "dC",
+      "name": "",
+      "role": "Domain",
+      "type": "Valor",
+      "category": "lvl10"
+    }
+  ]
+}

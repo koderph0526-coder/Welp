@@ -1,0 +1,79 @@
+/* Styling ex for Kortene, slik at jeg kan se hva jeg gjør*/
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.cardsBackground {
+  background-image: url(/img/DarkForestOpt2.png);
+  width: 100vw;
+  /* overflow: hidden; */
+  position: fixed;
+}
+
+.optCheatProof {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hiddenCards {
+  display: none;
+}
+
+.relevantCards {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  min-width: 700px;
+  padding: 10px;
+}
+
+img {
+  width: 100%;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  border: 2px solid #451f1f;
+  border-radius: 20px;
+  margin: 10px;
+  /* Placeholder farge og design, kan justeres ved ønske for å matche design */
+  /* background-color: #ebb380;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  height: 400px;
+  width: 260px;
+  margin: 30px; */
+  max-width: 460px;
+  transition: transform 0.8s ease-in-out;
+}
+
+.card:hover {
+  cursor: pointer;
+  box-shadow: 4px 4px 4px;
+  transform: scale(1.05);
+}
+
+.cardH4 {
+  font-weight: bold;
+  font-size: medium;
+  font-family: inherit;
+}
+
+.pIthalic {
+  font-weight: normal;
+  font-style: italic;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+button {
+  margin: 50px;
+  margin-left: 45%;
+  margin-left: 45%;
+  width: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
