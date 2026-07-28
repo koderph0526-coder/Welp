@@ -23,3 +23,5 @@ Clank, Drakona, Dwarf, Elf, Faerie, Fawn, Firbolg, Fungril, Galapa, Giant, Gobli
 - Mini cheat/empty code line for Domain cards: { "id": "dC", "name": "", "role": "Domain", "type": "", "category": "lvl1" }
 
 Use attribute "describtion" : "add text from cards here"?
+
+!!! NOTE to self! Bruk allCard.json til data, lag Fuske API, koble til "matte stykke" av async + event listener i MainScript, send så videre til separate js (f.ex Ancestry.js) for separat styling mulighet :D
